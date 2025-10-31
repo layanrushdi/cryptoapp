@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-cryptoapp-dev-9e67f-authRole",
+      "UnauthRoleArn": "arn:aws:iam::043309350781:role/amplify-cryptoapp-dev-9e67f-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::043309350781:role/amplify-cryptoapp-dev-9e67f-authRole",
+      "Region": "us-east-2",
+      "DeploymentBucketName": "amplify-cryptoapp-dev-9e67f-deployment",
+      "UnauthRoleName": "amplify-cryptoapp-dev-9e67f-unauthRole",
+      "StackName": "amplify-cryptoapp-dev-9e67f",
+      "StackId": "arn:aws:cloudformation:us-east-2:043309350781:stack/amplify-cryptoapp-dev-9e67f/aa6da6d0-b6a4-11f0-80f4-061576362bff",
+      "AmplifyAppId": "d3qvvjiarc4eb8"
+    }
+  }
+}
