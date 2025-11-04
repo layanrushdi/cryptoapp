@@ -13,7 +13,13 @@
     },
     "categories": {
       "function": {
-        "cryptofuntion": {}
+        "cryptofuntion": {
+          "deploymentBucketName": "amplify-cryptoapp-dev-9e67f-deployment",
+          "s3Key": "amplify-builds/cryptofuntion-6772617a42592f6b4f38-build.zip"
+        }
+      },
+      "api": {
+        "cryptoapi": {}
       }
     }
   }
