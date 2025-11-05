@@ -15,11 +15,17 @@
       "function": {
         "cryptofuntion": {
           "deploymentBucketName": "amplify-cryptoapp-dev-9e67f-deployment",
-          "s3Key": "amplify-builds/cryptofuntion-6772617a42592f6b4f38-build.zip"
+          "s3Key": "amplify-builds/cryptofuntion-4f4e4b32694e3367384c-build.zip"
         }
       },
       "api": {
         "cryptoapi": {}
+      },
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d3qvvjiarc4eb8",
+          "type": "manual"
+        }
       }
     }
   }
